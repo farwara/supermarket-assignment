@@ -1,4 +1,4 @@
-
+Submission for supermarket assignment
 # Inleiding
 
 Je hebt deze week geleerd over methodes, klassen en de if-statement. In deze opdracht ga je dit allemaal toepassen.
@@ -132,3 +132,4 @@ Pas de constructor aan zodat je geen `null` waardes kunt invullen.
 
 > Tip: Check voor al je producten of er een null waarde is ingevuld. Als dat zo is, zet daar dan een "fake" product neer, zoals `new Product("fake", 0, 0)`
 
+made changes to the last assignment
