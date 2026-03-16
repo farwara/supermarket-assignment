@@ -133,3 +133,4 @@ Pas de constructor aan zodat je geen `null` waardes kunt invullen.
 > Tip: Check voor al je producten of er een null waarde is ingevuld. Als dat zo is, zet daar dan een "fake" product neer, zoals `new Product("fake", 0, 0)`
 
 made changes to the last assignment
+//updated based on teacher feedback
